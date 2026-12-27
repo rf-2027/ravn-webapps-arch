@@ -1,6 +1,6 @@
 pkgbase = ravn-webapps
 	pkgdesc = Universal web application launchers, icons and runtime launcher for the RaVN workstation
-	pkgver = 1.1.17
+	pkgver = 1.1.18
 	pkgrel = 1
 	url = https://github.com/robert-flo/ravn-webapps
 	arch = any
@@ -13,7 +13,7 @@ pkgbase = ravn-webapps
 	optdepends = microsoft-edge-stable-bin: Microsoft Edge browser
 	optdepends = uwsm: Wayland Systemd Session Manager for app cgroup isolation
 	options = !debug
-	source = ravn-webapps-1.1.17.tar.gz::https://github.com/robert-flo/ravn-webapps/archive/refs/tags/v1.1.17.tar.gz
-	sha256sums = edc0c1bc03dc1cd6051650eaceef0186e479567cd8c0e5cdd0020d00c9d5cc09
+	source = ravn-webapps-1.1.18.tar.gz::https://github.com/robert-flo/ravn-webapps/archive/refs/tags/v1.1.18.tar.gz
+	sha256sums = 64dda3c67c8d3c77fe6d54c3db3df7a98ce1c9051709aa61b9c46e379d038abb
 
 pkgname = ravn-webapps
